@@ -1,0 +1,6 @@
+# How Gregale runs this app. See https://gregale.dev/docs/deploy-fastapi
+# Meta can't send a Gregale API key, so the app is public and checks Meta's
+# X-Hub-Signature-256 on every notification itself.
+access: public
+hosting:
+  health: /healthz
